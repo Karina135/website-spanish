@@ -1,0 +1,19 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f8f4"><title>Mi Español · Испанская платформа</title><link rel="stylesheet" href="style.css?v=3.1"></head><body>
+<div class="shell"><aside id="sidebar"><div class="brand"><div class="brandmark">ñ</div><div><strong>mi español.</strong><small>Твой личный курс</small></div></div><nav id="nav"></nav><div class="sidebottom"><div class="goal"><small>МОЯ ЦЕЛЬ</small><strong>¡Hola, A2!</strong><p>До 1 июня 2027</p><div class="bar"><i id="sideprogress"></i></div><small id="sidepercent">0% курса</small></div><div class="profile"><div class="avatar">К</div><div><b>Кариша</b><small>Estudiante de español</small></div></div></div></aside>
+<main><header><button id="mobile" aria-label="Меню">☰</button><div><b id="crumb">Мой день</b><small id="date"></small></div><div class="header-right"><span class="level" id="level-label">Уровень A1 → A2</span><div class="theme-control"><label for="theme-select" class="theme-label">Тема</label><select id="theme-select" aria-label="Цветовая тема"><option value="light">Светлая</option><option value="dark">Тёмная</option><option value="spain">Тёплая Испания</option></select></div><div class="account-controls"><button class="btn secondary" id="account-button" type="button">Войти</button><small id="sync-status" role="status" aria-live="polite" data-state="local">Локально</small></div><button class="iconbtn" id="backup" title="Резервная копия">↓</button></div></header><div id="app"></div><footer>Un día a la vez. · Один день за раз.</footer></main></div>
+<div id="toast" role="status"></div><input type="file" id="importfile" hidden accept=".json">
+<dialog id="account-dialog" class="account-dialog">
+  <div class="sectionhead"><h2 id="account-title">Вход в аккаунт</h2><button class="iconbtn" id="account-close" type="button" aria-label="Закрыть">×</button></div>
+  <p class="muted" id="account-info">Войди в аккаунт платформы (это не аккаунт Netlify), чтобы сохранять прогресс.</p>
+  <form id="account-form">
+    <label for="account-email">Email</label><input id="account-email" name="email" type="email" inputmode="email" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+    <label for="account-password">Пароль</label><input id="account-password" name="password" type="password" autocomplete="current-password" required>
+    <label id="show-password-label" class="show-password"><input id="show-password" type="checkbox"> Показать пароль</label><button type="submit" class="btn" id="account-submit">Войти</button>
+  </form>
+  <p id="account-message" class="notehint" role="status" aria-live="polite"></p><a id="account-external" class="textlink" href="https://kdsspanish.netlify.app/" target="_blank" rel="noopener" hidden>Открыть платформу в отдельной вкладке</a>
+  <button class="textlink" type="button" id="account-switch">Нет аккаунта? Зарегистрироваться</button>
+  <button class="textlink" type="button" id="account-forgot">Забыли пароль?</button>
+  <div class="rowbuttons"><button class="btn secondary" id="account-retry" hidden>Синхронизировать</button><button class="btn secondary" id="account-logout" hidden>Выйти</button></div>
+  <div id="conflict-actions" hidden><p>Сохрани резервную копию кнопкой скачивания в шапке.</p><div class="rowbuttons"><button class="btn secondary" id="keep-cloud">Облачная копия</button><button class="btn secondary" id="keep-local">Локальная копия</button></div></div>
+</dialog>
+<script src="lessons.js?v=3.1"></script><script src="placement.js?v=3.1"></script><script src="plan.js?v=3.1"></script><script src="audio-manifest.js?v=3.1"></script><script src="voice.js?v=3.1"></script><script src="app.js?v=3.1"></script><script type="module" src="auth-client.js?v=3.1"></script></body></html>

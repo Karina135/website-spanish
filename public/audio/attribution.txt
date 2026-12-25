@@ -1,0 +1,6 @@
+Spanish audio generated with Piper TTS (es_ES-sharvard-medium, female speaker 1).
+Model: https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/sharvard/medium
+Source: Spanish Harvard corpus (University of Edinburgh DataShare), https://datashare.ed.ac.uk/handle/10283/574
+Dataset licensed under Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/
+Audio generated from original course texts, at a slightly slowed learning pace, encoded to MP3.
+See model-card.txt for model and dataset details.
